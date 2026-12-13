@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "algorithm": "PPO",
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "seed": 7,
+  "timesteps": 8192,
+  "reward_stage": "place",
+  "parameter_delta_l2": 0.031227964907884598,
+  "sha256": "c88256b65b979a0bc44500b46b32ebde124b0defad6a0c1c7a8f4cbf74423b62",
+  "config": {
+    "source": "runs/ppo_window/stage_008/last.zip",
+    "source_sha256": "3cb4a2f61eddbb97af58c5b1e175cbf534f6f253d6eb6ef5cf251be38db9c329",
+    "seed": 7,
+    "reach_steps": 16384,
+    "place_steps": 8192,
+    "reach_lr": 0.01,
+    "place_lr": 0.0002,
+    "reward_stage": "place"
+  },
+  "seconds": 20.19003049999992,
+  "gain": [
+    0.5123277306556702,
+    0.83223956823349,
+    2.4120960235595703,
+    2.1157026290893555
+  ]
+}

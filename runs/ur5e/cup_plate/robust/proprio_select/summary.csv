@@ -1,0 +1,2 @@
+scene,types,n,successes,success_rate,wilson_low,wilson_high,failures,video_seeds
+select_camera_0,custom,50,0,0.0,6.938893903907228e-18,0.07134759913335872,timeout,

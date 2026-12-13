@@ -1,0 +1,432 @@
+{
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "parameters": {},
+  "max_steps": 1000,
+  "success_rate": 1.0,
+  "successes": 50,
+  "n": 50,
+  "wilson_95": [
+    0.9286524008666414,
+    1.0
+  ],
+  "episodes": [
+    {
+      "seed": 50000,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 62,
+      "reward": 94.8156262914107,
+      "failure": ""
+    },
+    {
+      "seed": 50001,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 68,
+      "reward": 93.47449300251381,
+      "failure": ""
+    },
+    {
+      "seed": 50002,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 60,
+      "reward": 95.14803501844804,
+      "failure": ""
+    },
+    {
+      "seed": 50003,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.4352550146777,
+      "failure": ""
+    },
+    {
+      "seed": 50004,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 60,
+      "reward": 95.2541791666912,
+      "failure": ""
+    },
+    {
+      "seed": 50005,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.36009838827027,
+      "failure": ""
+    },
+    {
+      "seed": 50006,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 107,
+      "reward": 85.43221177415849,
+      "failure": ""
+    },
+    {
+      "seed": 50007,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 135,
+      "reward": 79.6331452694975,
+      "failure": ""
+    },
+    {
+      "seed": 50008,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 58,
+      "reward": 95.50798453049372,
+      "failure": ""
+    },
+    {
+      "seed": 50009,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 60,
+      "reward": 95.18292377530402,
+      "failure": ""
+    },
+    {
+      "seed": 50010,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.46053065430348,
+      "failure": ""
+    },
+    {
+      "seed": 50011,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 74,
+      "reward": 92.31414098018823,
+      "failure": ""
+    },
+    {
+      "seed": 50012,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.45284347746515,
+      "failure": ""
+    },
+    {
+      "seed": 50013,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 58,
+      "reward": 95.52270079340809,
+      "failure": ""
+    },
+    {
+      "seed": 50014,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 61,
+      "reward": 94.96260465345658,
+      "failure": ""
+    },
+    {
+      "seed": 50015,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 73,
+      "reward": 92.50962885425123,
+      "failure": ""
+    },
+    {
+      "seed": 50016,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.33358193226269,
+      "failure": ""
+    },
+    {
+      "seed": 50017,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.46536995706194,
+      "failure": ""
+    },
+    {
+      "seed": 50018,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 77,
+      "reward": 91.63010888142142,
+      "failure": ""
+    },
+    {
+      "seed": 50019,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.3895300611797,
+      "failure": ""
+    },
+    {
+      "seed": 50020,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.40778241066997,
+      "failure": ""
+    },
+    {
+      "seed": 50021,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.36496137995005,
+      "failure": ""
+    },
+    {
+      "seed": 50022,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.44121040135752,
+      "failure": ""
+    },
+    {
+      "seed": 50023,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 60,
+      "reward": 95.1817858287246,
+      "failure": ""
+    },
+    {
+      "seed": 50024,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 93,
+      "reward": 88.33597877862874,
+      "failure": ""
+    },
+    {
+      "seed": 50025,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.43716226057951,
+      "failure": ""
+    },
+    {
+      "seed": 50026,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.42519811437785,
+      "failure": ""
+    },
+    {
+      "seed": 50027,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.42917114849047,
+      "failure": ""
+    },
+    {
+      "seed": 50028,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 74,
+      "reward": 92.28272644911672,
+      "failure": ""
+    },
+    {
+      "seed": 50029,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.42525695791016,
+      "failure": ""
+    },
+    {
+      "seed": 50030,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.34170763666862,
+      "failure": ""
+    },
+    {
+      "seed": 50031,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.42838286917366,
+      "failure": ""
+    },
+    {
+      "seed": 50032,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 60,
+      "reward": 95.24679535648353,
+      "failure": ""
+    },
+    {
+      "seed": 50033,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.379414761173,
+      "failure": ""
+    },
+    {
+      "seed": 50034,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.34955754136821,
+      "failure": ""
+    },
+    {
+      "seed": 50035,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.43658205973409,
+      "failure": ""
+    },
+    {
+      "seed": 50036,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 70,
+      "reward": 93.09850357254126,
+      "failure": ""
+    },
+    {
+      "seed": 50037,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.39840019514165,
+      "failure": ""
+    },
+    {
+      "seed": 50038,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.41221978418581,
+      "failure": ""
+    },
+    {
+      "seed": 50039,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 58,
+      "reward": 95.65138974735166,
+      "failure": ""
+    },
+    {
+      "seed": 50040,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 113,
+      "reward": 84.18938137052912,
+      "failure": ""
+    },
+    {
+      "seed": 50041,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.3856054235816,
+      "failure": ""
+    },
+    {
+      "seed": 50042,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 104,
+      "reward": 86.01476889229801,
+      "failure": ""
+    },
+    {
+      "seed": 50043,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 61,
+      "reward": 95.01338919106027,
+      "failure": ""
+    },
+    {
+      "seed": 50044,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 109,
+      "reward": 84.9667342891471,
+      "failure": ""
+    },
+    {
+      "seed": 50045,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.32026184717697,
+      "failure": ""
+    },
+    {
+      "seed": 50046,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 58,
+      "reward": 95.55737200919185,
+      "failure": ""
+    },
+    {
+      "seed": 50047,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.39874990735808,
+      "failure": ""
+    },
+    {
+      "seed": 50048,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 90,
+      "reward": 88.96001037033753,
+      "failure": ""
+    },
+    {
+      "seed": 50049,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.42310225650303,
+      "failure": ""
+    }
+  ],
+  "by_goal_slot": {
+    "0": {
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0
+    }
+  },
+  "runtime_provenance": {
+    "environment_sha256": "2f5a756808e8b68697b288370c057fffe2686a43a523b002390aa1856f994443",
+    "scenes_sha256": "eb33e12c32b9bb155520464b91201c7b931992cd743b0d6f614003c2c5d39177",
+    "mujoco_version": "3.3.7",
+    "reward_version": 3,
+    "success_version": 2
+  },
+  "checkpoint": "runs/ur5e/cup_plate/baseline/best.ts",
+  "kind": "bc",
+  "checkpoint_sha256": "6f49eb6cc1a4941be79a31ac7de735a0899b7671bb8569021ba66be9da55c67e"
+}

@@ -1,0 +1,738 @@
+{
+  "data_format": "lerobot_v3",
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "seed": 0,
+  "use_proprio": false,
+  "image_augmentation": false,
+  "train_episode_keys": [
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1000,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1001,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1002,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1003,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1004,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1005,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1006,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1007,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1008,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1009,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1010,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1011,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1012,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1013,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1014,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1015,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1016,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1017,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1018,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1019,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1020,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1021,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1022,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1023,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1024,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1025,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1026,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1027,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1028,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1029,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1030,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1031,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1032,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1033,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1034,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1035,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1036,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1037,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1038,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1039,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1040,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1041,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1042,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1043,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1044,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1045,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1046,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1047,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1048,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1049,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1050,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1051,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1052,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1053,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1054,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1055,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1056,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1057,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1058,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1059,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1060,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1061,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1062,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1063,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1064,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1065,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1066,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1067,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1068,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1069,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1070,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1071,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1072,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1073,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1074,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1075,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1076,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1077,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1078,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1079,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1080,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1081,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1082,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1083,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1084,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1085,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1086,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1087,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1088,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1089,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1090,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1091,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1092,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1093,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1094,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1095,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1096,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1097,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1098,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 1099,
+      "parameters": {}
+    }
+  ],
+  "val_episode_keys": [
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10000,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10001,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10002,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10003,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10004,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10005,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10006,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10007,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10008,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10009,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10010,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10011,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10012,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10013,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10014,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10015,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10016,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10017,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10018,
+      "parameters": {}
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 10019,
+      "parameters": {}
+    }
+  ],
+  "epochs": 30,
+  "batch_size": 64,
+  "lr": 0.0003,
+  "device": "mps",
+  "patience": 5,
+  "cache_frames": true
+}

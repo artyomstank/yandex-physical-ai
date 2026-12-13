@@ -1,0 +1,7852 @@
+{
+  "data_format": "lerobot_v3",
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "seed": 0,
+  "use_proprio": true,
+  "image_augmentation": false,
+  "shift_pixels": 2,
+  "train_episode_keys": [
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20000,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.9487,
+              0.9487,
+              0.9487
+            ],
+            "dir": [
+              0.1016,
+              0.4994,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20001,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.6176,
+              0.6176,
+              0.6176
+            ],
+            "dir": [
+              0.4959,
+              0.5585,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20002,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.9638,
+              0.9638,
+              0.9638
+            ],
+            "dir": [
+              0.0072,
+              0.5138,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20003,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.7077,
+              0.7077,
+              0.7077
+            ],
+            "dir": [
+              -0.1284,
+              0.5764,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20004,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.5748,
+              0.5645,
+              0.454,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20005,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.6092,
+              0.5376,
+              0.4772,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20006,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.7473,
+              0.6922,
+              0.5925,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20007,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.7856,
+              0.6861,
+              0.6383,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20008,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.3047,
+              -1.1157,
+              1.3343
+            ],
+            "fovy": [
+              48.1692
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20009,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2521,
+              -1.1018,
+              1.3757
+            ],
+            "fovy": [
+              47.3795
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20010,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2454,
+              -1.1989,
+              1.349
+            ],
+            "fovy": [
+              45.5192
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20011,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2012,
+              -1.199,
+              1.3159
+            ],
+            "fovy": [
+              50.6904
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20012,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0432
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20013,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0587
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20014,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0512
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20015,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0461
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20016,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0271
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "table_top": {
+            "rgba": [
+              0.6216,
+              0.5852,
+              0.5125,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20017,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2694,
+              -1.1321,
+              1.3253
+            ],
+            "fovy": [
+              48.8092
+            ]
+          }
+        },
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.7133,
+              0.7133,
+              0.7133
+            ],
+            "dir": [
+              0.5158,
+              0.2679,
+              -1.0
+            ]
+          }
+        },
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0571
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20018,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.5833,
+              0.5833,
+              0.5833
+            ],
+            "dir": [
+              0.4593,
+              0.2839,
+              -1.0
+            ]
+          }
+        },
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0246
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20019,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2026,
+              -1.1213,
+              1.3036
+            ],
+            "fovy": [
+              47.1937
+            ]
+          }
+        },
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0391
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "table_top": {
+            "rgba": [
+              0.5104,
+              0.4449,
+              0.3663,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20020,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.9487,
+              0.9487,
+              0.9487
+            ],
+            "dir": [
+              0.1016,
+              0.4994,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20021,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.6176,
+              0.6176,
+              0.6176
+            ],
+            "dir": [
+              0.4959,
+              0.5585,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20022,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.9638,
+              0.9638,
+              0.9638
+            ],
+            "dir": [
+              0.0072,
+              0.5138,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20023,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.7077,
+              0.7077,
+              0.7077
+            ],
+            "dir": [
+              -0.1284,
+              0.5764,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20024,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.5748,
+              0.5645,
+              0.454,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20025,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.6092,
+              0.5376,
+              0.4772,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20026,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.7473,
+              0.6922,
+              0.5925,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20027,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.7856,
+              0.6861,
+              0.6383,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20028,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.3047,
+              -1.1157,
+              1.3343
+            ],
+            "fovy": [
+              48.1692
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20029,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2521,
+              -1.1018,
+              1.3757
+            ],
+            "fovy": [
+              47.3795
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20030,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2454,
+              -1.1989,
+              1.349
+            ],
+            "fovy": [
+              45.5192
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20031,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2012,
+              -1.199,
+              1.3159
+            ],
+            "fovy": [
+              50.6904
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20032,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0432
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20033,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0587
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20034,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0512
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20035,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0461
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20036,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0271
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "table_top": {
+            "rgba": [
+              0.6216,
+              0.5852,
+              0.5125,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20037,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2694,
+              -1.1321,
+              1.3253
+            ],
+            "fovy": [
+              48.8092
+            ]
+          }
+        },
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.7133,
+              0.7133,
+              0.7133
+            ],
+            "dir": [
+              0.5158,
+              0.2679,
+              -1.0
+            ]
+          }
+        },
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0571
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20038,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.5833,
+              0.5833,
+              0.5833
+            ],
+            "dir": [
+              0.4593,
+              0.2839,
+              -1.0
+            ]
+          }
+        },
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0246
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20039,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2026,
+              -1.1213,
+              1.3036
+            ],
+            "fovy": [
+              47.1937
+            ]
+          }
+        },
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0391
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "table_top": {
+            "rgba": [
+              0.5104,
+              0.4449,
+              0.3663,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20040,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.9487,
+              0.9487,
+              0.9487
+            ],
+            "dir": [
+              0.1016,
+              0.4994,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20041,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.6176,
+              0.6176,
+              0.6176
+            ],
+            "dir": [
+              0.4959,
+              0.5585,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20042,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.9638,
+              0.9638,
+              0.9638
+            ],
+            "dir": [
+              0.0072,
+              0.5138,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20043,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.7077,
+              0.7077,
+              0.7077
+            ],
+            "dir": [
+              -0.1284,
+              0.5764,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20044,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.5748,
+              0.5645,
+              0.454,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20045,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.6092,
+              0.5376,
+              0.4772,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20046,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.7473,
+              0.6922,
+              0.5925,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20047,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.7856,
+              0.6861,
+              0.6383,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20048,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.3047,
+              -1.1157,
+              1.3343
+            ],
+            "fovy": [
+              48.1692
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20049,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2521,
+              -1.1018,
+              1.3757
+            ],
+            "fovy": [
+              47.3795
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20050,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2454,
+              -1.1989,
+              1.349
+            ],
+            "fovy": [
+              45.5192
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20051,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2012,
+              -1.199,
+              1.3159
+            ],
+            "fovy": [
+              50.6904
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20052,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0432
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20053,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0587
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20054,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0512
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20055,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0461
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20056,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0271
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "table_top": {
+            "rgba": [
+              0.6216,
+              0.5852,
+              0.5125,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20057,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2694,
+              -1.1321,
+              1.3253
+            ],
+            "fovy": [
+              48.8092
+            ]
+          }
+        },
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.7133,
+              0.7133,
+              0.7133
+            ],
+            "dir": [
+              0.5158,
+              0.2679,
+              -1.0
+            ]
+          }
+        },
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0571
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20058,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.5833,
+              0.5833,
+              0.5833
+            ],
+            "dir": [
+              0.4593,
+              0.2839,
+              -1.0
+            ]
+          }
+        },
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0246
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20059,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2026,
+              -1.1213,
+              1.3036
+            ],
+            "fovy": [
+              47.1937
+            ]
+          }
+        },
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0391
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "table_top": {
+            "rgba": [
+              0.5104,
+              0.4449,
+              0.3663,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20060,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.9487,
+              0.9487,
+              0.9487
+            ],
+            "dir": [
+              0.1016,
+              0.4994,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20061,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.6176,
+              0.6176,
+              0.6176
+            ],
+            "dir": [
+              0.4959,
+              0.5585,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20062,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.9638,
+              0.9638,
+              0.9638
+            ],
+            "dir": [
+              0.0072,
+              0.5138,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20063,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.7077,
+              0.7077,
+              0.7077
+            ],
+            "dir": [
+              -0.1284,
+              0.5764,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20064,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.5748,
+              0.5645,
+              0.454,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20065,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.6092,
+              0.5376,
+              0.4772,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20066,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.7473,
+              0.6922,
+              0.5925,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20067,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.7856,
+              0.6861,
+              0.6383,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20068,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.3047,
+              -1.1157,
+              1.3343
+            ],
+            "fovy": [
+              48.1692
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20069,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2521,
+              -1.1018,
+              1.3757
+            ],
+            "fovy": [
+              47.3795
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20070,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2454,
+              -1.1989,
+              1.349
+            ],
+            "fovy": [
+              45.5192
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20071,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2012,
+              -1.199,
+              1.3159
+            ],
+            "fovy": [
+              50.6904
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20072,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0432
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20073,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0587
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20074,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0512
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20075,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0461
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20076,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0271
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "table_top": {
+            "rgba": [
+              0.6216,
+              0.5852,
+              0.5125,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20077,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2694,
+              -1.1321,
+              1.3253
+            ],
+            "fovy": [
+              48.8092
+            ]
+          }
+        },
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.7133,
+              0.7133,
+              0.7133
+            ],
+            "dir": [
+              0.5158,
+              0.2679,
+              -1.0
+            ]
+          }
+        },
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0571
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20078,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.5833,
+              0.5833,
+              0.5833
+            ],
+            "dir": [
+              0.4593,
+              0.2839,
+              -1.0
+            ]
+          }
+        },
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0246
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20079,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2026,
+              -1.1213,
+              1.3036
+            ],
+            "fovy": [
+              47.1937
+            ]
+          }
+        },
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0391
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "table_top": {
+            "rgba": [
+              0.5104,
+              0.4449,
+              0.3663,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20080,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.9487,
+              0.9487,
+              0.9487
+            ],
+            "dir": [
+              0.1016,
+              0.4994,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20081,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.6176,
+              0.6176,
+              0.6176
+            ],
+            "dir": [
+              0.4959,
+              0.5585,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20082,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.9638,
+              0.9638,
+              0.9638
+            ],
+            "dir": [
+              0.0072,
+              0.5138,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20083,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.7077,
+              0.7077,
+              0.7077
+            ],
+            "dir": [
+              -0.1284,
+              0.5764,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20084,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.5748,
+              0.5645,
+              0.454,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20085,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.6092,
+              0.5376,
+              0.4772,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20086,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.7473,
+              0.6922,
+              0.5925,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20087,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.7856,
+              0.6861,
+              0.6383,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20088,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.3047,
+              -1.1157,
+              1.3343
+            ],
+            "fovy": [
+              48.1692
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20089,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2521,
+              -1.1018,
+              1.3757
+            ],
+            "fovy": [
+              47.3795
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20090,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2454,
+              -1.1989,
+              1.349
+            ],
+            "fovy": [
+              45.5192
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20091,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2012,
+              -1.199,
+              1.3159
+            ],
+            "fovy": [
+              50.6904
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20092,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0432
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              0.9433,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20093,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0587
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.2821,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20094,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0512
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.1666,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20095,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0461
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              0.8279,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20096,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0271
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.5261,
+              0.01,
+              0.001
+            ]
+          },
+          "table_top": {
+            "rgba": [
+              0.6216,
+              0.5852,
+              0.5125,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20097,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2694,
+              -1.1321,
+              1.3253
+            ],
+            "fovy": [
+              48.8092
+            ]
+          }
+        },
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.7133,
+              0.7133,
+              0.7133
+            ],
+            "dir": [
+              0.5158,
+              0.2679,
+              -1.0
+            ]
+          }
+        },
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0571
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.0869,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20098,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.5833,
+              0.5833,
+              0.5833
+            ],
+            "dir": [
+              0.4593,
+              0.2839,
+              -1.0
+            ]
+          }
+        },
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0246
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.2334,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 20099,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2026,
+              -1.1213,
+              1.3036
+            ],
+            "fovy": [
+              47.1937
+            ]
+          }
+        },
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0391
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.3356,
+              0.01,
+              0.001
+            ]
+          },
+          "table_top": {
+            "rgba": [
+              0.5104,
+              0.4449,
+              0.3663,
+              1.0
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "val_episode_keys": [
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30000,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.6441,
+              0.6441,
+              0.6441
+            ],
+            "dir": [
+              0.1606,
+              0.521,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30001,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.6207,
+              0.6207,
+              0.6207
+            ],
+            "dir": [
+              0.1581,
+              0.3445,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30002,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.5809,
+              0.481,
+              0.4473,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30003,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.6118,
+              0.5927,
+              0.5055,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30004,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2083,
+              -1.1563,
+              1.4013
+            ],
+            "fovy": [
+              50.24
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30005,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2044,
+              -1.1258,
+              1.3739
+            ],
+            "fovy": [
+              48.4443
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30006,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0426
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30007,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0422
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30008,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.3025,
+              -1.0967,
+              1.3107
+            ],
+            "fovy": [
+              45.7156
+            ]
+          }
+        },
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.7613,
+              0.7344,
+              0.6445,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30009,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.4895,
+              0.4895,
+              0.4895
+            ],
+            "dir": [
+              -0.1493,
+              -0.0362,
+              -1.0
+            ]
+          }
+        },
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0224
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "table_top": {
+            "rgba": [
+              0.5095,
+              0.4803,
+              0.3586,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30010,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.6441,
+              0.6441,
+              0.6441
+            ],
+            "dir": [
+              0.1606,
+              0.521,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30011,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.6207,
+              0.6207,
+              0.6207
+            ],
+            "dir": [
+              0.1581,
+              0.3445,
+              -1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30012,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.5809,
+              0.481,
+              0.4473,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30013,
+      "parameters": {
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.6118,
+              0.5927,
+              0.5055,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30014,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2083,
+              -1.1563,
+              1.4013
+            ],
+            "fovy": [
+              50.24
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30015,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.2044,
+              -1.1258,
+              1.3739
+            ],
+            "fovy": [
+              48.4443
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30016,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0426
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              0.8235,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30017,
+      "parameters": {
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0422
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              1.0259,
+              0.01,
+              0.001
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30018,
+      "parameters": {
+        "camera": {
+          "overview": {
+            "pos": [
+              1.3025,
+              -1.0967,
+              1.3107
+            ],
+            "fovy": [
+              45.7156
+            ]
+          }
+        },
+        "geom": {
+          "table_top": {
+            "rgba": [
+              0.7613,
+              0.7344,
+              0.6445,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "robot": "ur5e",
+      "task": "cup_plate",
+      "seed": 30019,
+      "parameters": {
+        "light": {
+          "key_light": {
+            "diffuse": [
+              0.4895,
+              0.4895,
+              0.4895
+            ],
+            "dir": [
+              -0.1493,
+              -0.0362,
+              -1.0
+            ]
+          }
+        },
+        "geom": {
+          "cup0_bottom": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ],
+            "mass": [
+              0.0224
+            ]
+          },
+          "cup0_lid": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall0": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall1": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall2": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall3": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall4": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall5": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall6": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall7": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall8": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall9": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall10": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_wall11": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle0": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle1": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "cup0_handle2": {
+            "friction": [
+              0.8714,
+              0.01,
+              0.001
+            ]
+          },
+          "table_top": {
+            "rgba": [
+              0.5095,
+              0.4803,
+              0.3586,
+              1.0
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "epoch": 45,
+  "schema": 1,
+  "sha256": "517e7afa1fd12a7029e84422445ad9091b1283bb84b4f7f789f15d22b0ed7b91"
+}

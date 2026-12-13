@@ -1,0 +1,120 @@
+{
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "kind": "rl",
+  "checkpoint": "runs/ppo_align/last.zip",
+  "episodes": 50,
+  "seed": 50000,
+  "rows": [
+    {
+      "scene": "select_light_0",
+      "types": "light",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "select_light_1",
+      "types": "light",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "select_table_0",
+      "types": "table",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "select_table_1",
+      "types": "table",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "select_camera_0",
+      "types": "camera",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "select_camera_1",
+      "types": "camera",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "select_physics_0",
+      "types": "physics",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "select_physics_1",
+      "types": "physics",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "select_combo_0",
+      "types": "camera+table",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "select_combo_1",
+      "types": "light+physics+table",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    }
+  ]
+}

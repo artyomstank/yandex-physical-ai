@@ -1,0 +1,15 @@
+{
+  "kept": [
+    "select_light_0",
+    "select_light_1",
+    "select_table_0",
+    "select_table_1",
+    "select_camera_0",
+    "select_camera_1",
+    "select_physics_0",
+    "select_physics_1",
+    "select_combo_0",
+    "select_combo_1"
+  ],
+  "dropped": []
+}

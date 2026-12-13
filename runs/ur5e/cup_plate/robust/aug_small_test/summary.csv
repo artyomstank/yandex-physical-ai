@@ -1,0 +1,6 @@
+scene,types,n,successes,success_rate,wilson_low,wilson_high,failures,video_seeds
+base,base,50,50,1.0,0.9286524008666414,1.0,,
+test_camera_0,custom,50,50,1.0,0.9286524008666414,1.0,,
+test_table_0,custom,50,48,0.96,0.8653990931249297,0.9889611156723802,timeout,
+test_light_0,custom,50,50,1.0,0.9286524008666414,1.0,,
+test_physics_0,custom,50,45,0.9,0.7863976856252035,0.9565242350681096,timeout,

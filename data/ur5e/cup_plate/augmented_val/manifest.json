@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "format": "lerobot_v3",
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "accepted": 20,
+  "requested": 20,
+  "attempts": [
+    {
+      "seed": 30000,
+      "success": true
+    },
+    {
+      "seed": 30001,
+      "success": true
+    },
+    {
+      "seed": 30002,
+      "success": true
+    },
+    {
+      "seed": 30003,
+      "success": true
+    },
+    {
+      "seed": 30004,
+      "success": true
+    },
+    {
+      "seed": 30005,
+      "success": true
+    },
+    {
+      "seed": 30006,
+      "success": true
+    },
+    {
+      "seed": 30007,
+      "success": true
+    },
+    {
+      "seed": 30008,
+      "success": true
+    },
+    {
+      "seed": 30009,
+      "success": true
+    },
+    {
+      "seed": 30010,
+      "success": true
+    },
+    {
+      "seed": 30011,
+      "success": true
+    },
+    {
+      "seed": 30012,
+      "success": true
+    },
+    {
+      "seed": 30013,
+      "success": true
+    },
+    {
+      "seed": 30014,
+      "success": true
+    },
+    {
+      "seed": 30015,
+      "success": true
+    },
+    {
+      "seed": 30016,
+      "success": true
+    },
+    {
+      "seed": 30017,
+      "success": true
+    },
+    {
+      "seed": 30018,
+      "success": true
+    },
+    {
+      "seed": 30019,
+      "success": true
+    }
+  ],
+  "only_success": true,
+  "state_only_preflight": true,
+  "runtime_provenance": {
+    "environment_sha256": "2f5a756808e8b68697b288370c057fffe2686a43a523b002390aa1856f994443",
+    "scenes_sha256": "eb33e12c32b9bb155520464b91201c7b931992cd743b0d6f614003c2c5d39177",
+    "mujoco_version": "3.3.7",
+    "reward_version": 3,
+    "success_version": 2
+  }
+}

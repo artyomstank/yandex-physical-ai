@@ -1,0 +1,56 @@
+{
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "parameters": {},
+  "max_steps": 1000,
+  "success_rate": 0.6666666666666666,
+  "successes": 2,
+  "n": 3,
+  "wilson_95": [
+    0.2076596008020477,
+    0.9385080552796037
+  ],
+  "episodes": [
+    {
+      "seed": 50000,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 60,
+      "reward": 95.13975733175143,
+      "failure": ""
+    },
+    {
+      "seed": 50001,
+      "goal_slot": 0,
+      "success": false,
+      "steps": 1000,
+      "reward": -28.774989348026565,
+      "failure": "timeout"
+    },
+    {
+      "seed": 50002,
+      "goal_slot": 0,
+      "success": true,
+      "steps": 59,
+      "reward": 95.50122737084845,
+      "failure": ""
+    }
+  ],
+  "by_goal_slot": {
+    "0": {
+      "n": 3,
+      "successes": 2,
+      "success_rate": 0.6666666666666666
+    }
+  },
+  "runtime_provenance": {
+    "environment_sha256": "2f5a756808e8b68697b288370c057fffe2686a43a523b002390aa1856f994443",
+    "scenes_sha256": "eb33e12c32b9bb155520464b91201c7b931992cd743b0d6f614003c2c5d39177",
+    "mujoco_version": "3.3.7",
+    "reward_version": 3,
+    "success_version": 2
+  },
+  "checkpoint": "runs/ur5e/cup_plate/aug_shift/best.ts",
+  "kind": "bc",
+  "checkpoint_sha256": "18da7fe67c663804fe52600b3aa3625d5a9e02147b17c8c95b8be0bc83cde995"
+}

@@ -1,0 +1,230 @@
+{
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "kind": "rl",
+  "checkpoint": "runs/ppo_align/last.zip",
+  "episodes": 50,
+  "seed": 50000,
+  "rows": [
+    {
+      "scene": "train_light_0",
+      "types": "light",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_light_1",
+      "types": "light",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_light_2",
+      "types": "light",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_light_3",
+      "types": "light",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_table_0",
+      "types": "table",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_table_1",
+      "types": "table",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_table_2",
+      "types": "table",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_table_3",
+      "types": "table",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_camera_0",
+      "types": "camera",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_camera_1",
+      "types": "camera",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_camera_2",
+      "types": "camera",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_camera_3",
+      "types": "camera",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_physics_0",
+      "types": "physics",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_physics_1",
+      "types": "physics",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_physics_2",
+      "types": "physics",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_physics_3",
+      "types": "physics",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_combo_0",
+      "types": "physics+table",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_combo_1",
+      "types": "camera+light+physics",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_combo_2",
+      "types": "light+physics",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "train_combo_3",
+      "types": "camera+physics+table",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    }
+  ]
+}

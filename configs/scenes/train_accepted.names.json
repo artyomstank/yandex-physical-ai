@@ -1,0 +1,25 @@
+{
+  "kept": [
+    "train_light_0",
+    "train_light_1",
+    "train_light_2",
+    "train_light_3",
+    "train_table_0",
+    "train_table_1",
+    "train_table_2",
+    "train_table_3",
+    "train_camera_0",
+    "train_camera_1",
+    "train_camera_2",
+    "train_camera_3",
+    "train_physics_0",
+    "train_physics_1",
+    "train_physics_2",
+    "train_physics_3",
+    "train_combo_0",
+    "train_combo_1",
+    "train_combo_2",
+    "train_combo_3"
+  ],
+  "dropped": []
+}

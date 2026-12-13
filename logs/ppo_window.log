@@ -1,0 +1,60 @@
+Reuse verified stage stage_000
+Reuse verified stage stage_001
+Reuse verified stage stage_002
+Train stage stage_003
+Train stage stage_004
+Train stage stage_005
+Train stage stage_006
+Train stage stage_007
+Train stage stage_008
+Train stage stage_009
+Train stage stage_010
+Train stage stage_011
+Train stage stage_012
+Train stage stage_013
+Train stage stage_014
+Train stage stage_015
+Train stage stage_016
+Train stage stage_017
+Train stage stage_018
+Train stage stage_019
+Train stage stage_020
+Train stage stage_021
+Train stage stage_022
+Train stage stage_023
+Train stage stage_024
+Train stage stage_025
+Train stage stage_026
+Train stage stage_027
+Final checkpoint: /workspace/runs/ppo_window/experts/ur5e/cup_plate/last.zip
+{
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "parameters": {},
+  "max_steps": 1000,
+  "success_rate": 0.0,
+  "successes": 0,
+  "n": 50,
+  "wilson_95": [
+    6.938893903907228e-18,
+    0.07134759913335872
+  ],
+  "by_goal_slot": {
+    "0": {
+      "n": 50,
+      "successes": 0,
+      "success_rate": 0.0
+    }
+  },
+  "runtime_provenance": {
+    "environment_sha256": "2f5a756808e8b68697b288370c057fffe2686a43a523b002390aa1856f994443",
+    "scenes_sha256": "eb33e12c32b9bb155520464b91201c7b931992cd743b0d6f614003c2c5d39177",
+    "mujoco_version": "3.3.7",
+    "reward_version": 3,
+    "success_version": 2
+  },
+  "checkpoint": "runs/ppo_window/experts/ur5e/cup_plate/last.zip",
+  "kind": "rl",
+  "checkpoint_sha256": "b38e77a49ad03e944181c4edaa8c7e704fa69bfa0b0129c8d4818e3de1cc373f"
+}
+caffeinate -i docker --host "unix://$HOME/.docker/run/docker.sock" run --rm    0.02s user 0.05s system 0% cpu 15:23.06 total

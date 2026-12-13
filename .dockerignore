@@ -1,0 +1,15 @@
+.git
+.venv
+runs
+data
+artifacts
+logs
+results
+submission
+lab2_panda
+selfcheck
+typescript
+dist
+__pycache__
+.pytest_cache
+.superpowers

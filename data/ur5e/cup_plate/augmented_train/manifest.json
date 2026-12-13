@@ -1,0 +1,419 @@
+{
+  "schema": 1,
+  "format": "lerobot_v3",
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "accepted": 100,
+  "requested": 100,
+  "attempts": [
+    {
+      "seed": 20000,
+      "success": true
+    },
+    {
+      "seed": 20001,
+      "success": true
+    },
+    {
+      "seed": 20002,
+      "success": true
+    },
+    {
+      "seed": 20003,
+      "success": true
+    },
+    {
+      "seed": 20004,
+      "success": true
+    },
+    {
+      "seed": 20005,
+      "success": true
+    },
+    {
+      "seed": 20006,
+      "success": true
+    },
+    {
+      "seed": 20007,
+      "success": true
+    },
+    {
+      "seed": 20008,
+      "success": true
+    },
+    {
+      "seed": 20009,
+      "success": true
+    },
+    {
+      "seed": 20010,
+      "success": true
+    },
+    {
+      "seed": 20011,
+      "success": true
+    },
+    {
+      "seed": 20012,
+      "success": true
+    },
+    {
+      "seed": 20013,
+      "success": true
+    },
+    {
+      "seed": 20014,
+      "success": true
+    },
+    {
+      "seed": 20015,
+      "success": true
+    },
+    {
+      "seed": 20016,
+      "success": true
+    },
+    {
+      "seed": 20017,
+      "success": true
+    },
+    {
+      "seed": 20018,
+      "success": true
+    },
+    {
+      "seed": 20019,
+      "success": true
+    },
+    {
+      "seed": 20020,
+      "success": true
+    },
+    {
+      "seed": 20021,
+      "success": true
+    },
+    {
+      "seed": 20022,
+      "success": true
+    },
+    {
+      "seed": 20023,
+      "success": true
+    },
+    {
+      "seed": 20024,
+      "success": true
+    },
+    {
+      "seed": 20025,
+      "success": true
+    },
+    {
+      "seed": 20026,
+      "success": true
+    },
+    {
+      "seed": 20027,
+      "success": true
+    },
+    {
+      "seed": 20028,
+      "success": true
+    },
+    {
+      "seed": 20029,
+      "success": true
+    },
+    {
+      "seed": 20030,
+      "success": true
+    },
+    {
+      "seed": 20031,
+      "success": true
+    },
+    {
+      "seed": 20032,
+      "success": true
+    },
+    {
+      "seed": 20033,
+      "success": true
+    },
+    {
+      "seed": 20034,
+      "success": true
+    },
+    {
+      "seed": 20035,
+      "success": true
+    },
+    {
+      "seed": 20036,
+      "success": true
+    },
+    {
+      "seed": 20037,
+      "success": true
+    },
+    {
+      "seed": 20038,
+      "success": true
+    },
+    {
+      "seed": 20039,
+      "success": true
+    },
+    {
+      "seed": 20040,
+      "success": true
+    },
+    {
+      "seed": 20041,
+      "success": true
+    },
+    {
+      "seed": 20042,
+      "success": true
+    },
+    {
+      "seed": 20043,
+      "success": true
+    },
+    {
+      "seed": 20044,
+      "success": true
+    },
+    {
+      "seed": 20045,
+      "success": true
+    },
+    {
+      "seed": 20046,
+      "success": true
+    },
+    {
+      "seed": 20047,
+      "success": true
+    },
+    {
+      "seed": 20048,
+      "success": true
+    },
+    {
+      "seed": 20049,
+      "success": true
+    },
+    {
+      "seed": 20050,
+      "success": true
+    },
+    {
+      "seed": 20051,
+      "success": true
+    },
+    {
+      "seed": 20052,
+      "success": true
+    },
+    {
+      "seed": 20053,
+      "success": true
+    },
+    {
+      "seed": 20054,
+      "success": true
+    },
+    {
+      "seed": 20055,
+      "success": true
+    },
+    {
+      "seed": 20056,
+      "success": true
+    },
+    {
+      "seed": 20057,
+      "success": true
+    },
+    {
+      "seed": 20058,
+      "success": true
+    },
+    {
+      "seed": 20059,
+      "success": true
+    },
+    {
+      "seed": 20060,
+      "success": true
+    },
+    {
+      "seed": 20061,
+      "success": true
+    },
+    {
+      "seed": 20062,
+      "success": true
+    },
+    {
+      "seed": 20063,
+      "success": true
+    },
+    {
+      "seed": 20064,
+      "success": true
+    },
+    {
+      "seed": 20065,
+      "success": true
+    },
+    {
+      "seed": 20066,
+      "success": true
+    },
+    {
+      "seed": 20067,
+      "success": true
+    },
+    {
+      "seed": 20068,
+      "success": true
+    },
+    {
+      "seed": 20069,
+      "success": true
+    },
+    {
+      "seed": 20070,
+      "success": true
+    },
+    {
+      "seed": 20071,
+      "success": true
+    },
+    {
+      "seed": 20072,
+      "success": true
+    },
+    {
+      "seed": 20073,
+      "success": true
+    },
+    {
+      "seed": 20074,
+      "success": true
+    },
+    {
+      "seed": 20075,
+      "success": true
+    },
+    {
+      "seed": 20076,
+      "success": true
+    },
+    {
+      "seed": 20077,
+      "success": true
+    },
+    {
+      "seed": 20078,
+      "success": true
+    },
+    {
+      "seed": 20079,
+      "success": true
+    },
+    {
+      "seed": 20080,
+      "success": true
+    },
+    {
+      "seed": 20081,
+      "success": true
+    },
+    {
+      "seed": 20082,
+      "success": true
+    },
+    {
+      "seed": 20083,
+      "success": true
+    },
+    {
+      "seed": 20084,
+      "success": true
+    },
+    {
+      "seed": 20085,
+      "success": true
+    },
+    {
+      "seed": 20086,
+      "success": true
+    },
+    {
+      "seed": 20087,
+      "success": true
+    },
+    {
+      "seed": 20088,
+      "success": true
+    },
+    {
+      "seed": 20089,
+      "success": true
+    },
+    {
+      "seed": 20090,
+      "success": true
+    },
+    {
+      "seed": 20091,
+      "success": true
+    },
+    {
+      "seed": 20092,
+      "success": true
+    },
+    {
+      "seed": 20093,
+      "success": true
+    },
+    {
+      "seed": 20094,
+      "success": true
+    },
+    {
+      "seed": 20095,
+      "success": true
+    },
+    {
+      "seed": 20096,
+      "success": true
+    },
+    {
+      "seed": 20097,
+      "success": true
+    },
+    {
+      "seed": 20098,
+      "success": true
+    },
+    {
+      "seed": 20099,
+      "success": true
+    }
+  ],
+  "only_success": true,
+  "state_only_preflight": true,
+  "runtime_provenance": {
+    "environment_sha256": "2f5a756808e8b68697b288370c057fffe2686a43a523b002390aa1856f994443",
+    "scenes_sha256": "eb33e12c32b9bb155520464b91201c7b931992cd743b0d6f614003c2c5d39177",
+    "mujoco_version": "3.3.7",
+    "reward_version": 3,
+    "success_version": 2
+  }
+}

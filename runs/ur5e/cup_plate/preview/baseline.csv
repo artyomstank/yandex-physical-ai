@@ -1,0 +1,4 @@
+seed,goal_slot,success,steps,reward,failure
+50000,0,True,62,94.8156262914107,
+50001,0,True,68,93.47449300251381,
+50002,0,True,60,95.14803501844804,

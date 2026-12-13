@@ -1,0 +1,6 @@
+model,kind,scene,n,successes,success_rate,wilson_95,seeds,mean_steps,failures,sha256
+A,rl,base,50,0,0.0,"[0.00, 0.07]",50000-50049,1000.0,timeout:50,4db9daff7299
+B,rl,base,50,0,0.0,"[0.00, 0.07]",50000-50049,1000.0,timeout:50,b38e77a49ad0
+C,rl,base,50,0,0.0,"[0.00, 0.07]",50000-50049,1000.0,timeout:50,3ccb82d01922
+PPO-8192,rl,base,50,50,1.0,"[0.93, 1.00]",50000-50049,66.0,,13ed3130358c
+PPO-16384,rl,base,50,50,1.0,"[0.93, 1.00]",50000-50049,59.6,,c88256b65b97

@@ -1,0 +1,339 @@
+{
+  "schema": 1,
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "ranges": {
+    "light_scale": [
+      0.55,
+      1.15
+    ],
+    "light_dir_jitter": 0.35,
+    "table_jitter": 0.14,
+    "camera_shift": 0.06,
+    "camera_fovy": [
+      43.0,
+      54.0
+    ],
+    "cup_friction": [
+      0.8,
+      1.6
+    ],
+    "cup_mass_scale": [
+      0.7,
+      2.0
+    ]
+  },
+  "split_seeds": {
+    "train": 101,
+    "select": 202,
+    "test": 303
+  },
+  "splits": {
+    "train": [
+      {
+        "name": "train_light_0",
+        "types": [
+          "light"
+        ],
+        "file": "train/train_light_0.json"
+      },
+      {
+        "name": "train_light_1",
+        "types": [
+          "light"
+        ],
+        "file": "train/train_light_1.json"
+      },
+      {
+        "name": "train_light_2",
+        "types": [
+          "light"
+        ],
+        "file": "train/train_light_2.json"
+      },
+      {
+        "name": "train_light_3",
+        "types": [
+          "light"
+        ],
+        "file": "train/train_light_3.json"
+      },
+      {
+        "name": "train_table_0",
+        "types": [
+          "table"
+        ],
+        "file": "train/train_table_0.json"
+      },
+      {
+        "name": "train_table_1",
+        "types": [
+          "table"
+        ],
+        "file": "train/train_table_1.json"
+      },
+      {
+        "name": "train_table_2",
+        "types": [
+          "table"
+        ],
+        "file": "train/train_table_2.json"
+      },
+      {
+        "name": "train_table_3",
+        "types": [
+          "table"
+        ],
+        "file": "train/train_table_3.json"
+      },
+      {
+        "name": "train_camera_0",
+        "types": [
+          "camera"
+        ],
+        "file": "train/train_camera_0.json"
+      },
+      {
+        "name": "train_camera_1",
+        "types": [
+          "camera"
+        ],
+        "file": "train/train_camera_1.json"
+      },
+      {
+        "name": "train_camera_2",
+        "types": [
+          "camera"
+        ],
+        "file": "train/train_camera_2.json"
+      },
+      {
+        "name": "train_camera_3",
+        "types": [
+          "camera"
+        ],
+        "file": "train/train_camera_3.json"
+      },
+      {
+        "name": "train_physics_0",
+        "types": [
+          "physics"
+        ],
+        "file": "train/train_physics_0.json"
+      },
+      {
+        "name": "train_physics_1",
+        "types": [
+          "physics"
+        ],
+        "file": "train/train_physics_1.json"
+      },
+      {
+        "name": "train_physics_2",
+        "types": [
+          "physics"
+        ],
+        "file": "train/train_physics_2.json"
+      },
+      {
+        "name": "train_physics_3",
+        "types": [
+          "physics"
+        ],
+        "file": "train/train_physics_3.json"
+      },
+      {
+        "name": "train_combo_0",
+        "types": [
+          "physics",
+          "table"
+        ],
+        "file": "train/train_combo_0.json"
+      },
+      {
+        "name": "train_combo_1",
+        "types": [
+          "camera",
+          "light",
+          "physics"
+        ],
+        "file": "train/train_combo_1.json"
+      },
+      {
+        "name": "train_combo_2",
+        "types": [
+          "light",
+          "physics"
+        ],
+        "file": "train/train_combo_2.json"
+      },
+      {
+        "name": "train_combo_3",
+        "types": [
+          "camera",
+          "physics",
+          "table"
+        ],
+        "file": "train/train_combo_3.json"
+      }
+    ],
+    "select": [
+      {
+        "name": "select_light_0",
+        "types": [
+          "light"
+        ],
+        "file": "select/select_light_0.json"
+      },
+      {
+        "name": "select_light_1",
+        "types": [
+          "light"
+        ],
+        "file": "select/select_light_1.json"
+      },
+      {
+        "name": "select_table_0",
+        "types": [
+          "table"
+        ],
+        "file": "select/select_table_0.json"
+      },
+      {
+        "name": "select_table_1",
+        "types": [
+          "table"
+        ],
+        "file": "select/select_table_1.json"
+      },
+      {
+        "name": "select_camera_0",
+        "types": [
+          "camera"
+        ],
+        "file": "select/select_camera_0.json"
+      },
+      {
+        "name": "select_camera_1",
+        "types": [
+          "camera"
+        ],
+        "file": "select/select_camera_1.json"
+      },
+      {
+        "name": "select_physics_0",
+        "types": [
+          "physics"
+        ],
+        "file": "select/select_physics_0.json"
+      },
+      {
+        "name": "select_physics_1",
+        "types": [
+          "physics"
+        ],
+        "file": "select/select_physics_1.json"
+      },
+      {
+        "name": "select_combo_0",
+        "types": [
+          "camera",
+          "table"
+        ],
+        "file": "select/select_combo_0.json"
+      },
+      {
+        "name": "select_combo_1",
+        "types": [
+          "light",
+          "physics",
+          "table"
+        ],
+        "file": "select/select_combo_1.json"
+      }
+    ],
+    "test": [
+      {
+        "name": "test_light_0",
+        "types": [
+          "light"
+        ],
+        "file": "test/test_light_0.json"
+      },
+      {
+        "name": "test_light_1",
+        "types": [
+          "light"
+        ],
+        "file": "test/test_light_1.json"
+      },
+      {
+        "name": "test_table_0",
+        "types": [
+          "table"
+        ],
+        "file": "test/test_table_0.json"
+      },
+      {
+        "name": "test_table_1",
+        "types": [
+          "table"
+        ],
+        "file": "test/test_table_1.json"
+      },
+      {
+        "name": "test_camera_0",
+        "types": [
+          "camera"
+        ],
+        "file": "test/test_camera_0.json"
+      },
+      {
+        "name": "test_camera_1",
+        "types": [
+          "camera"
+        ],
+        "file": "test/test_camera_1.json"
+      },
+      {
+        "name": "test_physics_0",
+        "types": [
+          "physics"
+        ],
+        "file": "test/test_physics_0.json"
+      },
+      {
+        "name": "test_physics_1",
+        "types": [
+          "physics"
+        ],
+        "file": "test/test_physics_1.json"
+      },
+      {
+        "name": "test_combo_0",
+        "types": [
+          "camera",
+          "light"
+        ],
+        "file": "test/test_combo_0.json"
+      },
+      {
+        "name": "test_combo_1",
+        "types": [
+          "light",
+          "physics",
+          "table"
+        ],
+        "file": "test/test_combo_1.json"
+      },
+      {
+        "name": "test_combo_2",
+        "types": [
+          "camera",
+          "light"
+        ],
+        "file": "test/test_combo_2.json"
+      }
+    ]
+  }
+}

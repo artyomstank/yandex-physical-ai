@@ -1,0 +1,10 @@
+{
+  "source": "runs/ppo_window/stage_008/last.zip",
+  "source_sha256": "3cb4a2f61eddbb97af58c5b1e175cbf534f6f253d6eb6ef5cf251be38db9c329",
+  "seed": 7,
+  "reach_steps": 8192,
+  "place_steps": 8192,
+  "reach_lr": 0.01,
+  "place_lr": 0.0002,
+  "reward_stage": "place"
+}

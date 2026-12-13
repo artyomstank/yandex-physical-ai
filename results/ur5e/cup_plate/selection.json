@@ -1,0 +1,37 @@
+{
+  "selection_seed": 50000,
+  "final_seed": 60000,
+  "variants": [
+    "light_0",
+    "table_0",
+    "camera_0",
+    "physics_0"
+  ],
+  "models": {
+    "rl": {
+      "path": "runs/ppo_align/last.zip",
+      "sha256": "c88256b65b979a0bc44500b46b32ebde124b0defad6a0c1c7a8f4cbf74423b62",
+      "epoch": null
+    },
+    "baseline": {
+      "path": "runs/ur5e/cup_plate/baseline/best.ts",
+      "sha256": "6f49eb6cc1a4941be79a31ac7de735a0899b7671bb8569021ba66be9da55c67e",
+      "epoch": 30
+    },
+    "proprio": {
+      "path": "runs/ur5e/cup_plate/proprio/best.ts",
+      "sha256": "5baadf5e350526aec340d1965d8640ebc7a9a49674f2b5f9ec70616277a4455c",
+      "epoch": 30
+    },
+    "proprio_25": {
+      "path": "runs/ur5e/cup_plate/proprio_25/best.ts",
+      "sha256": "a3cba019786bce0458c8d1527089ddee0cab85fbcfb77fe702825758235f9586",
+      "epoch": 29
+    },
+    "aug_small": {
+      "path": "runs/ur5e/cup_plate/aug_small/best.ts",
+      "sha256": "adce03b18a8149874048243535e78a7214dcdce0f0c704f6e312be49a2d523ae",
+      "epoch": 45
+    }
+  }
+}

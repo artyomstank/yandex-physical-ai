@@ -1,0 +1,11 @@
+scene,types,n,successes,success_rate,wilson_low,wilson_high,failures,video_seeds
+select_light_0,light,50,50,1.0,0.9286524008666414,1.0,,
+select_light_1,light,50,50,1.0,0.9286524008666414,1.0,,
+select_table_0,table,50,50,1.0,0.9286524008666414,1.0,,
+select_table_1,table,50,50,1.0,0.9286524008666414,1.0,,
+select_camera_0,camera,50,50,1.0,0.9286524008666414,1.0,,
+select_camera_1,camera,50,50,1.0,0.9286524008666414,1.0,,
+select_physics_0,physics,50,50,1.0,0.9286524008666414,1.0,,
+select_physics_1,physics,50,50,1.0,0.9286524008666414,1.0,,
+select_combo_0,camera+table,50,50,1.0,0.9286524008666414,1.0,,
+select_combo_1,light+physics+table,50,50,1.0,0.9286524008666414,1.0,,

@@ -1,0 +1,13 @@
+{"name": "base", "quat": "0 0 0 -1", "childclass": "ur5e", "pos": "0 0 .4"}
+{"name": "shoulder_link", "pos": "0 0 0.163"}
+{"name": "upper_arm_link", "pos": "0 0.138 0", "quat": "1 0 1 0"}
+{"name": "forearm_link", "pos": "0 -0.131 0.425"}
+{"name": "wrist_1_link", "pos": "0 0 0.392", "quat": "1 0 1 0"}
+{"name": "wrist_2_link", "pos": "0 0.127 0"}
+{"name": "wrist_3_link", "pos": "0 0 0.1"}
+{"name": "tool", "pos": "0 0.1 0", "quat": "-1 1 0 0", "childclass": "tool"}
+{"name": "left_finger", "pos": "0 0.008 0"}
+{"name": "right_finger", "pos": "0 -0.008 0"}
+{"name": "table", "pos": ".35 0 .375"}
+{"name": "cup0", "pos": "0.42 -0.14 0.438"}
+{"name": "target0", "pos": "0.48 0.16 0.414"}

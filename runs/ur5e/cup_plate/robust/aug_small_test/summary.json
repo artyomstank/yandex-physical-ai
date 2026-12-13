@@ -1,0 +1,65 @@
+{
+  "robot": "ur5e",
+  "task": "cup_plate",
+  "kind": "bc",
+  "checkpoint": "runs/ur5e/cup_plate/aug_small/best.ts",
+  "episodes": 50,
+  "seed": 60000,
+  "rows": [
+    {
+      "scene": "base",
+      "types": "base",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "test_camera_0",
+      "types": "custom",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "test_table_0",
+      "types": "custom",
+      "n": 50,
+      "successes": 48,
+      "success_rate": 0.96,
+      "wilson_low": 0.8653990931249297,
+      "wilson_high": 0.9889611156723802,
+      "failures": "timeout",
+      "video_seeds": ""
+    },
+    {
+      "scene": "test_light_0",
+      "types": "custom",
+      "n": 50,
+      "successes": 50,
+      "success_rate": 1.0,
+      "wilson_low": 0.9286524008666414,
+      "wilson_high": 1.0,
+      "failures": "",
+      "video_seeds": ""
+    },
+    {
+      "scene": "test_physics_0",
+      "types": "custom",
+      "n": 50,
+      "successes": 45,
+      "success_rate": 0.9,
+      "wilson_low": 0.7863976856252035,
+      "wilson_high": 0.9565242350681096,
+      "failures": "timeout",
+      "video_seeds": ""
+    }
+  ]
+}
